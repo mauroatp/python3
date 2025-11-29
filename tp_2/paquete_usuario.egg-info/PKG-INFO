@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: paquete_usuario
+Version: 1.0.0
+Summary: Paquete de usuarios para sistema de login, registro y compras
+Author: Mauro
+Author-email: mauroatp@gmail.com
+Requires-Python: >=3.6
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-python
+Dynamic: summary
